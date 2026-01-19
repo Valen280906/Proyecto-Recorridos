@@ -1,0 +1,7 @@
+pandas
+numpy
+scipy
+google-generativeai
+fpdf
+python-docx
+openpyxl
